@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases & generated outputs
+data/*.db
+data/*.db-journal
+outputs/
+*.log

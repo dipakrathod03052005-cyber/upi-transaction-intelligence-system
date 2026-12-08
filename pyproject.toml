@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upi-transaction-intelligence"
+version = "1.0.0"
+description = "Real-time UPI Transaction Intelligence System for fraud detection, VPA graph analytics, bank/PSP rail health monitoring, and spend intelligence."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+upi-intel = "upi_intel.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
